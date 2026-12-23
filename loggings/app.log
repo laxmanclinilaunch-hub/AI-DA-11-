@@ -1,0 +1,4 @@
+[ 2026-12-22 11:52:26,229] root - INFO - I'm going to start my program
+[ 2026-12-22 11:56:26,454] root - WARNING - this is my first warning
+[ 2026-12-23 11:11:15,341] root - ERROR - this is my first error
+[ 2026-12-23 11:13:04,329] root - CRITICAL - this is my first critical error
