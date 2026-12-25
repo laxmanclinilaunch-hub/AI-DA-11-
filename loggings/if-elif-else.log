@@ -1,6 +1,28 @@
-[ 2026-12-23 11:59:16,055] root - INFO - yes
-[ 2026-12-23 11:59:16,056] root - INFO - No
-[ 2026-12-23 11:59:16,056] root - INFO - a==11 condtion was wrong
-[ 2026-12-23 11:59:16,056] root - INFO - we are trying to compare 10 with 10
-[ 2026-12-23 11:59:16,056] root - INFO - all the above conditinas was wrong
-[ 2026-12-23 11:59:16,056] root - INFO - yes , it is ramu
+[ 2026-12-25 11:31:42,455] root - INFO - yes
+[ 2026-12-25 11:31:42,456] root - INFO - No
+[ 2026-12-25 11:31:42,456] root - INFO - a==11 condtion was wrong
+[ 2026-12-25 11:31:42,456] root - INFO - we are trying to compare 10 with 10
+[ 2026-12-25 11:31:42,456] root - INFO - all the above conditinas was wrong
+[ 2026-12-25 11:31:42,456] root - INFO - yes , it is ramu
+[ 2026-12-25 11:31:42,456] root - INFO - this is negative number
+[ 2026-12-25 11:31:42,456] root - INFO - 10
+[ 2026-12-25 11:31:43,741] root - INFO - 9
+[ 2026-12-25 11:31:43,741] root - INFO - <class 'str'>
+[ 2026-12-25 11:31:45,869] root - INFO - 9
+[ 2026-12-25 11:31:45,869] root - INFO - <class 'str'>
+[ 2026-12-25 11:31:47,009] root - INFO - 9
+[ 2026-12-25 11:31:47,009] root - INFO - <class 'int'>
+[ 2026-12-25 11:31:48,029] root - INFO - 9.0
+[ 2026-12-25 11:31:48,030] root - INFO - <class 'float'>
+[ 2026-12-25 11:31:49,301] root - INFO - 9.0
+[ 2026-12-25 11:31:49,301] root - INFO - this is positive number
+[ 2026-12-25 11:31:49,302] root - INFO - the above condition fails
+[ 2026-12-25 11:31:49,302] root - INFO - this is laxman
+[ 2026-12-25 11:31:49,302] root - INFO - above condition fails
+[ 2026-12-25 11:31:49,302] root - INFO - 1
+[ 2026-12-25 11:31:49,302] root - INFO - 2
+[ 2026-12-25 11:31:49,302] root - INFO - 3
+[ 2026-12-25 11:31:49,302] root - INFO - 7
+[ 2026-12-25 11:31:49,302] root - INFO - I have nothing to say
+[ 2026-12-25 11:31:49,303] root - INFO - come on you aced your test
+[ 2026-12-25 11:31:49,303] root - INFO -  this is true

@@ -77,4 +77,129 @@ else:
 
 
 
-                 
+number1=-2
+number2=9
+
+if number1>0:
+    if number2 <10:
+        logging.info(number1+number2)
+
+    else:
+        logging.info("should be greater than 10")
+
+elif number1<0:
+    logging.info("this is negative number")
+
+else:
+    logging.info("this number is zero")
+
+
+
+a=10
+
+logging.info(a)
+
+
+b=input("this  :")
+
+logging.info(b)
+
+logging.info(type(b))
+
+c=input("this is :")
+
+
+logging.info(c)
+
+logging.info(type(c))
+
+
+c=int(input("this is number :"))
+
+logging.info(c)
+
+logging.info(type(c))
+
+
+
+d=float(input("this is float:"))
+
+logging.info(d)
+
+logging.info(type(d))
+
+
+
+val=float(input("enter a floating number"))
+
+logging.info(val)
+
+if val>0:
+    logging.info("this is positive number")
+elif val==0:
+    logging.info("enter value is Zero")
+else:
+    logging.info("enter value is negative number")   
+
+
+a=10
+if a<10 and a==10:
+    logging.info("try to do something")
+
+else:
+    logging.info("the above condition fails")    
+
+
+
+a="laxman"
+
+if a=='laxman' or a=="LAXMAN":
+    logging.info("this is laxman")
+else:
+    logging.info("above condition fails")    
+
+
+
+a="laxman"
+
+if a=='laxman' and a=="LAXMAN":
+    logging.info("this is laxman")
+else:
+    logging.info("above condition fails")    
+
+
+l=[1,2,3,7,"laxman",9.9,6+8j]
+
+
+for i in l:
+    if type(i)==int:
+        logging.info(i)
+
+
+
+### Truthy& Falsy
+  # all values are considered "Truthy" except for the following which are falsy
+# None,False ,0,0.0
+# [ ] - an empty list
+# { } -- an empty dict 
+# () -- an empty tuple 
+# " "  --an empty string 
+
+
+if False:
+    logging.info("what do you say?")
+else:
+    logging.info("I have nothing to say")    
+
+
+if [ ]:
+    logging.info("well i had a really bad day !")
+
+else:
+    logging.info("come on you aced your test")    
+
+
+if {1:2,3:4}:
+    logging.info(" this is true")
+else:
+    logging.info("this is false")    
